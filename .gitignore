@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache (if you test)
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE settings (optional but recommended)
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store

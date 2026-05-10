@@ -1,0 +1,16 @@
+# Maze size
+WIDTH=20
+HEIGHT=15
+
+# Entry and exit points
+ENTRY=0,0
+EXIT=19,14
+
+# Output file
+OUTPUT_FILE=output_maze.txt
+
+# Maze type
+PERFECT=True
+
+# Seed for reproducibility
+SEED=42
